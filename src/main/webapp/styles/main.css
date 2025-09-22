@@ -1,0 +1,100 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nền chung */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #ffeaf4); /* tone hồng pastel */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Khung chính */
+.container {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px;
+    width: 400px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.container:hover {
+    transform: translateY(-4px);
+}
+
+/* Tiêu đề */
+.container h1 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #e75480; /* hồng đậm */
+    margin-bottom: 20px;
+}
+
+/* Input */
+.input-box {
+    margin: 15px 0;
+    text-align: left;
+}
+
+.input-box label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5a3c9;
+    border-radius: 10px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #e75480;
+}
+
+/* Nút bấm */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #e75480;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #d1446c;
+}
+
+/* Footer nhỏ */
+.footer {
+    font-size: 13px;
+    color: #777;
+    margin-top: 20px;
+}
+.footer a {
+    color: #e75480;
+    text-decoration: none;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
